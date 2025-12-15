@@ -1,0 +1,81 @@
+/* Container to center content */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  /* General body retro vibe */
+  body {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0e6d2;
+    font-family: 'Courier New', Courier, monospace;
+    color: #333;
+    margin: 0;
+    /* padding: 20px; */
+  }
+  
+  /* Links */
+  a {
+    color: #1a1aff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Buttons */
+  button {
+    background-color: #ffcc00;
+    border: 2px solid #cc9900;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    margin: 5px;
+    transition: 0.2s;
+  }
+  
+  button:hover {
+    background-color: #ffd633;
+  }
+  
+  /* Page title */
+  h1 {
+    color: #990000;
+    font-size: 2em;
+    border-bottom: 2px solid #990000;
+    padding-bottom: 4px;
+    margin-bottom: 20px;
+  }
+  
+  /* Blog post container */
+  .post-card {
+    border: 2px dotted #3333cc;
+    background-color: #ffffcc;
+    padding: 12px;
+    margin: 12px auto;
+    text-align: left; /* Keep text left-aligned inside card */
+    max-width: 600px;
+  }
+  
+  .post-card h3 {
+    color: #cc3300;
+    margin-bottom: 6px;
+  }
+  
+  .post-card p {
+    line-height: 1.4;
+    margin-bottom: 6px;
+  }
+  
+  .post-card small {
+    font-size: 0.8em;
+    color: #666600;
+  }
+  
